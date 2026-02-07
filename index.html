@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For You 💖</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating hearts -->
+<div class="hearts">
+    <span>💖</span><span>💕</span><span>💗</span><span>💘</span><span>💞</span>
+    <span>💖</span><span>💕</span><span>💗</span><span>💘</span><span>💞</span>
+</div>
+
+<!-- Confetti container -->
+<div id="confetti"></div>
+
+<!-- PAGE 1 -->
+<div class="container glow entrance" id="mainPage">
+
+    <img src="assets/stickers/cute1.jpg" class="sticker top-left slow">
+    <img src="assets/stickers/cute2.jpg" class="sticker top-right fast">
+
+    <h1 class="title shimmer">Suhana, Will you be my Valentine? 💕</h1>
+    <p class="subtext">I have something special for you ✨</p>
+
+    <div class="buttons">
+        <button id="yesBtn">YES 💖</button>
+        <button id="noBtn">NO 😤</button>
+    </div>
+
+    <img src="assets/stickers/cute3.jpg" class="sticker bottom-left fast">
+    <img src="assets/stickers/cute4.jpg" class="sticker bottom-right slow">
+</div>
+
+<!-- PAGE 2 -->
+<div class="container hidden entrance glow" id="yesPage">
+
+    <h1 class="yes-title bounce">I knew it 😌💖</h1>
+
+    <p class="love-line">Good choice as always. I Love Youuuu💖, This song is for you 🎶 </p>
+
+    <!-- No rotation -->
+    <img src="assets/stickers/cute5.jpg" class="big-sticker float-soft">
+
+    <audio id="loveSong" controls>
+        <source src="assets/music/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <p class="final-text">
+        Happy Valentine’s Day 💘 <br>
+        You mean a lot to me.
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

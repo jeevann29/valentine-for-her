@@ -1,0 +1,213 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+    background: radial-gradient(circle at top, #ffe1ee, #ffd1e8, #ffffff);
+}
+
+/* Floating hearts */
+.hearts span {
+    position: absolute;
+    bottom: -40px;
+    font-size: 22px;
+    opacity: 0.6;
+    animation: floatHeart 12s linear infinite;
+}
+
+.hearts span:nth-child(even) { animation-duration: 10s; }
+.hearts span:nth-child(odd) { animation-duration: 14s; }
+
+@keyframes floatHeart {
+    from { transform: translateY(0) rotate(0deg); }
+    to { transform: translateY(-120vh) rotate(360deg); }
+}
+
+/* Confetti */
+#confetti span {
+    position: absolute;
+    top: -10px;
+    font-size: 20px;
+    animation: confettiFall 3s linear forwards;
+}
+
+@keyframes confettiFall {
+    to {
+        transform: translateY(120vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* Container */
+.container {
+    max-width: 520px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.9);
+    border-radius: 30px;
+    padding: 40px 45px 55px;
+    text-align: center;
+    box-shadow: 0 25px 60px rgba(255,77,136,0.3);
+    backdrop-filter: blur(12px);
+    position: relative;
+}
+
+/* Entrance */
+.entrance {
+    animation: scaleIn 1s ease forwards;
+}
+
+@keyframes scaleIn {
+    from { transform: scale(0.85); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Glow */
+.glow {
+    animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+    0% { box-shadow: 0 0 20px rgba(255,77,136,0.4); }
+    50% { box-shadow: 0 0 45px rgba(255,77,136,0.75); }
+    100% { box-shadow: 0 0 20px rgba(255,77,136,0.4); }
+}
+
+/* Titles */
+.title, .yes-title {
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: #ff4d88;
+}
+
+.shimmer {
+    animation: shimmer 2.5s infinite;
+}
+
+@keyframes shimmer {
+    0% { text-shadow: 0 0 5px #ffb6c1; }
+    50% { text-shadow: 0 0 20px #ff4d88; }
+    100% { text-shadow: 0 0 5px #ffb6c1; }
+}
+
+.bounce {
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+/* Text */
+.subtext {
+    color: #ff6f9f;
+}
+
+.love-line {
+    font-size: 1.2rem;
+    color: #ff4d88;
+}
+
+.song-name {
+    margin: 10px 0 20px;
+    font-size: 1rem;
+    color: #ff6f9f;
+    font-style: italic;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 40px;
+    position: relative;
+    height: 80px;
+}
+
+button {
+    font-size: 1.2rem;
+    padding: 14px 36px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#yesBtn {
+    background: linear-gradient(135deg, #ff4d88, #ff85a2);
+    color: white;
+}
+
+#yesBtn:hover {
+    transform: scale(1.15);
+}
+
+#noBtn {
+    background: #eee;
+    color: #555;
+    position: absolute;
+}
+
+/* Stickers */
+.sticker {
+    width: 90px;
+    position: absolute;
+    border-radius: 20px;
+    animation: floatSticker 4s ease-in-out infinite;
+}
+
+.slow { animation-duration: 5s; }
+.fast { animation-duration: 3s; }
+
+@keyframes floatSticker {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px) rotate(2deg); }
+    100% { transform: translateY(0); }
+}
+
+.top-left { top: 10px; left: 10px; }
+.top-right { top: 10px; right: 10px; }
+.bottom-left { bottom: 10px; left: 10px; }
+.bottom-right { bottom: 10px; right: 10px; }
+
+/* Song page image */
+.big-sticker {
+    width: 200px;
+    margin: 25px auto;
+}
+
+.float-soft {
+    animation: floatSoft 4s ease-in-out infinite;
+}
+
+@keyframes floatSoft {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* Audio */
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Final text */
+.final-text {
+    margin-top: 30px;
+    font-size: 1.25rem;
+    color: #ff4d88;
+    font-weight: 500;
+    animation: fadeUp 2s ease forwards;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Utility */
+.hidden {
+    display: none;
+}
+
